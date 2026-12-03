@@ -19,6 +19,32 @@ Copyright of every publication is held by the corresponding publisher. PDFs are 
 
 ## International journals (selected)
 
+0. F. Gullo, D. Mandaglio, A. Tagarelli<br>
+[Polarized Communities Meet Densest Subgraph: Efficient and Effective Polarization Detection in Signed Networks](https://doi.org/10.1145/3779064)<br>
+ACM Transactions on Knowledge Discovery from Data (**TKDD**), 20(2): 26:1-26:26, 2026<br>
+[[pdf](https://dl.acm.org/doi/epdf/10.1145/3779064)] [[code&data](https://github.com/Ralyhu/DSP-2PC)]
+
+0. F. Gullo, D. Mandaglio, A. Tagarelli<br> 
+[Top-k Diverse Polarized Communities in Signed Networks](https://doi.org/10.1007/s10994-026-07098-8)<br>
+Machine Learning (**MACH**), 115(7): 166, 2026<br>
+[[pdf](https://link.springer.com/content/pdf/10.1007/s10994-026-07098-8.pdf)] [[code&data](https://github.com/Ralyhu/topk-2pc)]
+
+0. R. Garc´ıa, M. A. Prado-Romero, F. Gullo, G. Stilo<br>
+[On the Minimization of Graph Counterfactual Explanations: Theory and a Local Bounded Search Algorithm](https://doi.org/10.1007/s10994-026-07157-0)<br> 
+Machine Learning (**MACH**), 115(10): 224, 2026<br>
+[[pdf](https://link.springer.com/content/pdf/10.1007/s10994-026-07157-0.pdf)] [[code&data](https://github.com/aiim-research/GRETEL)]
+
+0. G. C. M. Amaral, S. Costantini, G. De Gasperis, L. De Lauretis, P. Dell’Acqua, G. Guiz-
+zardi, F. Gullo, A. Rafanelli<br>
+[Combining Neural Empathy-Aware Behavior Trees With Knowledge Graphs for Affective Human-AI Teaming](https://doi.org/10.1109/TAFFC.2025.3641641)<br>
+IEEE Transactions on Affective Computing (**TAFF**), 17(2): 1328-1343, 2026<br>
+[[pdf](/files/papers/TAFF26.pdf)] [[code&data](https://github.com/AAAI-DISIM-UnivAQ/TAFF)]
+
+0. R. Giancotti, F. Gullo, P. H. Guzzi, E. Serra, P. Veltri<br> 
+[Segmentation of temporal graphs](https://doi.org/10.1016/j.ins.2025.122930)<br>
+Information Sciences (**INS**), 733: 122930, 2026<br>
+[[pdf](/files/papers/INS26.pdf)] [[code&data](https://github.com/rafgia/temporal-graph-segmentation)]
+
 0. B. Lakha, J. Layne, E. Serra, F. Gullo, S. Jajodia<br> 
 [CAPTOR: Cyber Attack Protection via Temporal Online Graph Representation Learning](https://doi.org/10.1109/TBDATA.2025.3621145)<br> 
 IEEE Transactions on Big Data (**TBDATA**), 2025<br>
