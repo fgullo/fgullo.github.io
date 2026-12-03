@@ -207,6 +207,7 @@ Computer Methods and Programs in Biomedicine (**CMPB**), 95(2 suppl.):S12-S21, 2
 
 0. A. D’Angelo, F. Gullo, D. Mottin, S. Ranu, G. Stilo<br>
 [Lethe: Link Inference Attacks For Evaluation of Edge Unlearning Methods]()<br>
+In Proceedings of the Annual Conference on Neural Information Processing Systems (**NeurIPS '26**). Sidney, Australia - Atlanta, USA - Paris, France, Dec 6-13, 2026<br>
 
 
 
