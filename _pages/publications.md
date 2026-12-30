@@ -401,6 +401,11 @@ Synthesis Lectures on Data Mining and Knowledge Discovery, Springer, 2022
 
     ## Other journals
 
+0. E. Zohrevandi, P. Dell'Acqua, S. Costantini, F. Gullo<br>
+[Design of an AI-Based Decision-Support Framework to Enhance Road Safety in Varying Autonomy Conditions Using Virtual Reality](https://doi.org/10.1007/s42979-025-04580-3)<br> 
+SN Computer Science, 7(1): 126, 2026<br>
+[[pdf](https://link.springer.com/content/pdf/10.1007/s42979-025-04580-3.pdf)]
+
 0. E. Serra, F. Spezzano, F. Gullo<br>
 [CIKM 2024 Conference Report](https://doi.org/10.1145/3726831.3726832)<br> 
 SIGWEB Newsletter, Vol. 2025, No. Winter, 2025<br>
@@ -431,6 +436,10 @@ Physics Procedia, 62:18-22, 2015<br>
 
     ## Other international conferences
 
+0. A. D'Angelo, F. A. D'Asaro, F. Gullo, M. P. Kato, D. Mandaglio, E. Serra, F. Spezzano, G. Stilo<br>
+[Preface to the WSDM 2026 Workshops Companion Volume](https://doi.org/10.1145/3779211.3805474)<br> 
+In Proceedings of the ACM International Conference on Web Search and Data Mining (**WSDM Companion**). Boise, ID, USA, February 22-26, 2026<br>
+[[pdf](https://dl.acm.org/doi/epdf/10.1145/3779211.3805474)]
 
 0. A. Anagnostopoulos, V. Arrigoni, F. Gullo, G. Salvatori, L. Severini<br>
 [General-Purpose Query Processing on Summary Graphs](https://doi.org/10.1007/978-3-031-85386-9_29)<br>
