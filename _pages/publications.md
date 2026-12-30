@@ -539,6 +539,17 @@ In XML Data Mining: Models, Methods, and Applications, IGI Global, 2012, pp. 449
 
     ## Edited volumes
 
+0. Baratchi *et al.*<br>
+Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2026 – Applied Data Science Track, Demo Track and Industrial Track, Proceedings, Part VIII](https://doi.org/10.1007/978-3-032-37679-4)<br> 
+Lecture Notes in Computer Science (LNCS) 16950, Springer, 2027, ISBN 978-3-032-37684-8.
+
+0. Baratchi *et al.*<br>
+Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2026 – Applied Data Science Track, Demo Track and Industrial Track, Proceedings, Part IX](https://doi.org/10.1007/978-3-032-37682-4)<br> 
+Lecture Notes in Computer Science (LNCS) 16950, Springer, 2027, ISBN 978-3-032-37684-8.
+
+0. Baratchi *et al.*<br>
+Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2026 – Applied Data Science Track, Demo Track and Industrial Track, Proceedings, Part X](https://doi.org/10.1007/978-3-032-37685-5)<br> 
+Lecture Notes in Computer Science (LNCS) 16950, Springer, 2027, ISBN 978-3-032-37684-8.
 
 48. Koprinska *et al.*<br> 
 [Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2022, Proceedings, Part I](https://doi.org/10.1007/978-3-031-23618-1)<br>
