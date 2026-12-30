@@ -551,6 +551,14 @@ Lecture Notes in Computer Science (LNCS) 16950, Springer, 2027, ISBN 978-3-032-3
 Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2026 – Applied Data Science Track, Demo Track and Industrial Track, Proceedings, Part X](https://doi.org/10.1007/978-3-032-37685-5)<br> 
 Lecture Notes in Computer Science (LNCS) 16950, Springer, 2027, ISBN 978-3-032-37684-8.
 
+0. Manco *et al.*<br>
+[WSDM '26: Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining](https://doi.org/10.1145/3773966)<br>
+ACM, 2026, ISBN 979-8-4007-2292-9.
+
+0. Serra *et al.*<br> 
+[WSDM '26: Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining – Companion](https://doi.org/10.1145/3779211)<br> 
+ACM, 2026, ISBN 979-8-4007-2358-2.
+
 48. Koprinska *et al.*<br> 
 [Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2022, Proceedings, Part I](https://doi.org/10.1007/978-3-031-23618-1)<br>
 Communications in Computer and Information Science (CCIS) 1752, Springer, 2023, ISBN 978-3-031-23617-4
